@@ -1,0 +1,16 @@
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\bin\Debug\net8.0\StudentScore.exe
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\bin\Debug\net8.0\StudentScore.deps.json
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\bin\Debug\net8.0\StudentScore.runtimeconfig.json
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\bin\Debug\net8.0\StudentScore.runtimeconfig.dev.json
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\bin\Debug\net8.0\StudentScore.dll
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\bin\Debug\net8.0\StudentScore.pdb
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\obj\Debug\net8.0\StudentScore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\obj\Debug\net8.0\StudentScore.AssemblyInfoInputs.cache
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\obj\Debug\net8.0\StudentScore.AssemblyInfo.cs
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\obj\Debug\net8.0\StudentScore.csproj.CoreCompileInputs.cache
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\obj\Debug\net8.0\StudentScore.dll
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\obj\Debug\net8.0\refint\StudentScore.dll
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\obj\Debug\net8.0\StudentScore.pdb
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\obj\Debug\net8.0\StudentScore.genruntimeconfig.cache
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\obj\Debug\net8.0\ref\StudentScore.dll
+C:\Users\kewarin\Desktop\CS34204_Chapter04_Workshop\02_StageCode\W04\obj\Debug\net8.0\StudentS.6C075980.Up2Date
